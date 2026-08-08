@@ -1,6 +1,6 @@
 # SuperBFSI — AI-Powered Email Marketing Automation
 
-![CI](https://github.com/REPLACE_WITH_YOUR_USERNAME/superbfsi-ai-email-marketing/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.comANUJ-YADAV22,/superbfsi-ai-email-marketing/actions/workflows/ci.yml/badge.svg)
 
 An end-to-end, multi-agent marketing automation platform built for a fictional
 Banking, Financial Services & Insurance (BFSI) company. It predicts customer
