@@ -1,0 +1,11 @@
+email,name,age,location,income,engagement,purchase_history,product_interest,last_interaction_days
+arjun.sharma@gmail.com,Arjun Sharma,22,Delhi,25000,high,credit_card,Personal Loan,3
+priya.mehta@outlook.com,Priya Mehta,34,Mumbai,75000,medium,"insurance,mutual_fund",Investment Plan,15
+ravi.kumar@yahoo.com,Ravi Kumar,58,Pune,120000,low,"insurance,fd",Insurance Plan,45
+sneha.patel@gmail.com,Sneha Patel,28,Ahmedabad,42000,high,"credit_card,personal_loan",Credit Card,1
+mohan.das@gmail.com,Mohan Das,45,Kolkata,55000,medium,mutual_fund,Investment Plan,20
+divya.nair@gmail.com,Divya Nair,31,Chennai,68000,high,"insurance,credit_card",Personal Loan,7
+vikram.singh@rediffmail.com,Vikram Singh,62,Jaipur,90000,low,"fd,insurance",Insurance Plan,60
+anita.joshi@gmail.com,Anita Joshi,24,Bangalore,35000,medium,,Credit Card,10
+rohit.verma@hotmail.com,Rohit Verma,39,Hyderabad,85000,high,"personal_loan,credit_card,mutual_fund",Investment Plan,2
+kavita.reddy@gmail.com,Kavita Reddy,52,Pune,65000,medium,insurance,Insurance Plan,30

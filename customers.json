@@ -1,0 +1,112 @@
+[
+  {
+    "email": "arjun.sharma@gmail.com",
+    "name": "Arjun Sharma",
+    "age": 22,
+    "location": "Delhi",
+    "income": 25000,
+    "engagement": "high",
+    "purchase_history": ["credit_card"],
+    "product_interest": "Personal Loan",
+    "last_interaction_days": 3
+  },
+  {
+    "email": "priya.mehta@outlook.com",
+    "name": "Priya Mehta",
+    "age": 34,
+    "location": "Mumbai",
+    "income": 75000,
+    "engagement": "medium",
+    "purchase_history": ["insurance", "mutual_fund"],
+    "product_interest": "Investment Plan",
+    "last_interaction_days": 15
+  },
+  {
+    "email": "ravi.kumar@yahoo.com",
+    "name": "Ravi Kumar",
+    "age": 58,
+    "location": "Pune",
+    "income": 120000,
+    "engagement": "low",
+    "purchase_history": ["insurance", "fd"],
+    "product_interest": "Insurance Plan",
+    "last_interaction_days": 45
+  },
+  {
+    "email": "sneha.patel@gmail.com",
+    "name": "Sneha Patel",
+    "age": 28,
+    "location": "Ahmedabad",
+    "income": 42000,
+    "engagement": "high",
+    "purchase_history": ["credit_card", "personal_loan"],
+    "product_interest": "Credit Card",
+    "last_interaction_days": 1
+  },
+  {
+    "email": "mohan.das@gmail.com",
+    "name": "Mohan Das",
+    "age": 45,
+    "location": "Kolkata",
+    "income": 55000,
+    "engagement": "medium",
+    "purchase_history": ["mutual_fund"],
+    "product_interest": "Investment Plan",
+    "last_interaction_days": 20
+  },
+  {
+    "email": "divya.nair@gmail.com",
+    "name": "Divya Nair",
+    "age": 31,
+    "location": "Chennai",
+    "income": 68000,
+    "engagement": "high",
+    "purchase_history": ["insurance", "credit_card"],
+    "product_interest": "Personal Loan",
+    "last_interaction_days": 7
+  },
+  {
+    "email": "vikram.singh@rediffmail.com",
+    "name": "Vikram Singh",
+    "age": 62,
+    "location": "Jaipur",
+    "income": 90000,
+    "engagement": "low",
+    "purchase_history": ["fd", "insurance"],
+    "product_interest": "Insurance Plan",
+    "last_interaction_days": 60
+  },
+  {
+    "email": "anita.joshi@gmail.com",
+    "name": "Anita Joshi",
+    "age": 24,
+    "location": "Bangalore",
+    "income": 35000,
+    "engagement": "medium",
+    "purchase_history": [],
+    "product_interest": "Credit Card",
+    "last_interaction_days": 10
+  },
+  {
+    "email": "rohit.verma@hotmail.com",
+    "name": "Rohit Verma",
+    "age": 39,
+    "location": "Hyderabad",
+    "income": 85000,
+    "engagement": "high",
+    "purchase_history": ["personal_loan", "credit_card", "mutual_fund"],
+    "product_interest": "Investment Plan",
+    "last_interaction_days": 2
+  },
+  {
+    "email": "kavita.reddy@gmail.com",
+    "name": "Kavita Reddy",
+    "age": 52,
+    "location": "Pune",
+    "income": 65000,
+    "engagement": "medium",
+    "purchase_history": ["insurance"],
+    "product_interest": "Insurance Plan",
+    "last_interaction_days": 30
+  }
+]

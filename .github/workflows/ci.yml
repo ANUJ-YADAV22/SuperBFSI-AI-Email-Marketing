@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          pip install pytest
+
+      - name: Run tests
+        env:
+          DEMO_MODE: "true"
+        run: pytest -v
+
+      - name: Verify every module imports cleanly
+        run: |
+          python -c "
+          import importlib, glob, sys
+          bad = []
+          for f in glob.glob('**/*.py', recursive=True):
+              if '__pycache__' in f or f.startswith('tests/'):
+                  continue
+              mod = f[:-3].replace('/', '.')
+              try:
+                  importlib.import_module(mod)
+              except Exception as e:
+                  bad.append((f, e))
+          if bad:
+              for f, e in bad:
+                  print(f, '::', e)
+              sys.exit(1)
+          print(f'All modules import cleanly.')
+          "

@@ -1,0 +1,33 @@
+# Environment / secrets
+.env
+.env.local
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Model + data artifacts (regenerated at runtime)
+data/behaviour_model.pkl
+data/email_tracker.json
+data/email_queue.json
+data/feedback_log.json
+data/retrain_history.json
+data/llm_traces.json
+data/eval_scores.json
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml

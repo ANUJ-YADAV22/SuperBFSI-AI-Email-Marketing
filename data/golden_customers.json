@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Rohit Verma",
+    "email": "rohit.verma@example.com",
+    "age": 22,
+    "location": "Bangalore",
+    "income": 24000,
+    "engagement": "high",
+    "purchase_history": [],
+    "product_interest": "Credit Card",
+    "last_interaction_days": 2
+  },
+  {
+    "name": "Sunita Rao",
+    "email": "sunita.rao@example.com",
+    "age": 41,
+    "location": "Chennai",
+    "income": 95000,
+    "engagement": "medium",
+    "purchase_history": ["insurance", "mutual_fund"],
+    "product_interest": "Investment Plan",
+    "last_interaction_days": 10
+  },
+  {
+    "name": "Imran Sheikh",
+    "email": "imran.sheikh@example.com",
+    "age": 58,
+    "location": "Lucknow",
+    "income": 60000,
+    "engagement": "low",
+    "purchase_history": ["fd"],
+    "product_interest": "Insurance Plan",
+    "last_interaction_days": 45
+  },
+  {
+    "name": "Ananya Iyer",
+    "email": "ananya.iyer@example.com",
+    "age": 29,
+    "location": "Pune",
+    "income": 52000,
+    "engagement": "high",
+    "purchase_history": ["credit_card"],
+    "product_interest": "Personal Loan",
+    "last_interaction_days": 1
+  },
+  {
+    "name": "Devendra Patil",
+    "email": "devendra.patil@example.com",
+    "age": 35,
+    "location": "Ahmedabad",
+    "income": 38000,
+    "engagement": "medium",
+    "purchase_history": [],
+    "product_interest": "Personal Loan",
+    "last_interaction_days": 20
+  }
+]

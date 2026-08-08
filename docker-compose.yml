@@ -1,0 +1,24 @@
+services:
+  app:
+    build: .
+    command: streamlit run app.py --server.address=0.0.0.0
+    ports:
+      - "8501:8501"
+    volumes:
+      - .:/app   # bind-mount source → edit locally, no rebuild needed
+    environment:
+      - DEMO_MODE=true
+    env_file:
+      - .env
+
+  server:
+    build: .
+    command: python server.py
+    ports:
+      - "5001:5001"
+    volumes:
+      - .:/app
+    environment:
+      - DEMO_MODE=true
+    env_file:
+      - .env
